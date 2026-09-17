@@ -1,0 +1,78 @@
+name: OpenCode Free Models Monitor
+
+on:
+  schedule:
+    # 09:00 AM IST = 03:30 UTC
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+    inputs:
+      force_notify:
+        description: "Send the daily Telegram report now"
+        required: false
+        type: boolean
+        default: false
+      weekly_summary:
+        description: "Force weekly summary for this manual run"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: opencode-free-model-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      REPORT_TIMEZONE: Asia/Kolkata
+      ENABLE_WEEKLY_SUMMARY: "true"
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Monitor OpenCode free models
+        shell: bash
+        run: |
+          EXTRA_ARGS=""
+          if [[ "${{ inputs.force_notify }}" == "true" ]]; then
+            EXTRA_ARGS="$EXTRA_ARGS --force-notify"
+          fi
+          if [[ "${{ inputs.weekly_summary }}" == "true" ]]; then
+            EXTRA_ARGS="$EXTRA_ARGS --weekly yes"
+          else
+            EXTRA_ARGS="$EXTRA_ARGS --weekly auto"
+          fi
+          python scripts/monitor.py $EXTRA_ARGS
+
+      - name: Commit updated snapshot and history
+        if: success()
+        run: |
+          if git diff --quiet -- data/; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "Update OpenCode free model snapshot"
+          git push
