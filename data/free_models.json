@@ -1,3 +1,47 @@
 {
-  "models": []
+  "checked_at": "2026-09-17T20:58:52.753844+05:30",
+  "source": "https://opencode.ai/v2/docs/console/models/",
+  "count": 8,
+  "models": [
+    {
+      "id": "big-pickle",
+      "name": "Big Pickle",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "deepseek-v4-flash-free",
+      "name": "DeepSeek V4 Flash Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "laguna-s-2.1-free",
+      "name": "Laguna S 2.1 Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "ling-3.0-tiny-free",
+      "name": "Ling-3.0-tiny Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "longcat-2.0-free",
+      "name": "LongCat-2.0 Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "mimo-v2.5-free",
+      "name": "MiMo-V2.5 Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "nemotron-3-ultra-free",
+      "name": "Nemotron 3 Ultra Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "north-mini-code-free",
+      "name": "North Mini Code Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    }
+  ]
 }
