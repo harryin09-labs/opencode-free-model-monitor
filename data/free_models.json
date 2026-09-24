@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-09-23T14:17:49.587911+05:30",
+  "checked_at": "2026-09-24T14:12:34.694493+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 8,
+  "count": 9,
   "models": [
     {
       "id": "big-pickle",
@@ -41,6 +41,11 @@
     {
       "id": "nemotron-3.5-lightning-free",
       "name": "Nemotron 3.5 Lightning Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "space-bunny-free",
+      "name": "Space Bunny Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     }
   ]

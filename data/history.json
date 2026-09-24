@@ -107,6 +107,20 @@
         }
       ],
       "changed": []
+    },
+    {
+      "date": "2026-09-24",
+      "checked_at": "2026-09-24T14:12:34.694493+05:30",
+      "count": 9,
+      "added": [
+        {
+          "id": "space-bunny-free",
+          "name": "Space Bunny Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [],
+      "changed": []
     }
   ]
 }
