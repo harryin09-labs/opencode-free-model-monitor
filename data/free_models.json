@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-09-26T14:17:54.866450+05:30",
+  "checked_at": "2026-09-27T14:59:35.266106+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 9,
+  "count": 10,
   "models": [
     {
       "id": "big-pickle",
@@ -16,6 +16,11 @@
     {
       "id": "ling-3.0-flash-fin-free",
       "name": "Ling 3.0 Flash Fin Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "longcat-2.5-preview-free",
+      "name": "LongCat 2.5 Preview Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {

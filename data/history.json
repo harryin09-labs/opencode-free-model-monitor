@@ -137,6 +137,20 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-09-27",
+      "checked_at": "2026-09-27T14:59:35.266106+05:30",
+      "count": 10,
+      "added": [
+        {
+          "id": "longcat-2.5-preview-free",
+          "name": "LongCat 2.5 Preview Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [],
+      "changed": []
     }
   ]
 }
