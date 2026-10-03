@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-10-02T15:30:37.802314+05:30",
+  "checked_at": "2026-10-03T14:53:40.037329+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 10,
+  "count": 12,
   "models": [
     {
       "id": "big-pickle",
       "name": "Big Pickle",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "fledge-alpha-free",
+      "name": "Fledge Alpha Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
@@ -16,6 +21,11 @@
     {
       "id": "ling-3.0-flash-fin-free",
       "name": "Ling 3.0 Flash Fin Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "ling-3.1-flash-free",
+      "name": "Ling 3.1 Flash Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
