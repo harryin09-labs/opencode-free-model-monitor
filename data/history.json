@@ -234,6 +234,20 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-10-07",
+      "checked_at": "2026-10-07T16:01:31.406653+05:30",
+      "count": 13,
+      "added": [
+        {
+          "id": "exo-free",
+          "name": "Exo Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [],
+      "changed": []
     }
   ]
 }
