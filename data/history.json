@@ -256,6 +256,26 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-10-09",
+      "checked_at": "2026-10-09T16:21:25.009388+05:30",
+      "count": 13,
+      "added": [
+        {
+          "id": "step-5-preview-free",
+          "name": "Step 5 Preview Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [
+        {
+          "id": "fledge-alpha-free",
+          "name": "Fledge Alpha Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "changed": []
     }
   ]
 }

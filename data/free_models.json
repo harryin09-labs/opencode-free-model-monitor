@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-10-08T16:22:40.243284+05:30",
+  "checked_at": "2026-10-09T16:21:25.009388+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
   "count": 13,
   "models": [
@@ -11,11 +11,6 @@
     {
       "id": "exo-free",
       "name": "Exo Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
-    {
-      "id": "fledge-alpha-free",
-      "name": "Fledge Alpha Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
@@ -66,6 +61,11 @@
     {
       "id": "space-bunny-free",
       "name": "Space Bunny Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "step-5-preview-free",
+      "name": "Step 5 Preview Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     }
   ]
