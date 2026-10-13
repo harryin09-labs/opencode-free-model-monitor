@@ -300,6 +300,20 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-10-13",
+      "checked_at": "2026-10-13T16:28:05.576049+05:30",
+      "count": 14,
+      "added": [
+        {
+          "id": "cat-jam-free",
+          "name": "Cat Jam Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [],
+      "changed": []
     }
   ]
 }
