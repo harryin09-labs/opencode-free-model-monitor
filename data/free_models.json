@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-10-14T14:28:59.134315+05:30",
+  "checked_at": "2026-10-15T14:03:01.749297+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 14,
+  "count": 13,
   "models": [
     {
       "id": "big-pickle",
@@ -14,6 +14,11 @@
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
+      "id": "deepseek-v4.1-flash-free",
+      "name": "DeepSeek V4.1 Flash Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
       "id": "exo-free",
       "name": "Exo Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
@@ -21,16 +26,6 @@
     {
       "id": "jev-1.13-free",
       "name": "Jev 1.13 Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
-    {
-      "id": "ling-3.0-flash-fin-free",
-      "name": "Ling 3.0 Flash Fin Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
-    {
-      "id": "ling-3.1-flash-free",
-      "name": "Ling 3.1 Flash Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
