@@ -377,6 +377,26 @@
         }
       ],
       "changed": []
+    },
+    {
+      "date": "2026-10-17",
+      "checked_at": "2026-10-17T13:29:44.350816+05:30",
+      "count": 15,
+      "added": [
+        {
+          "id": "beam-free",
+          "name": "Beam Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [
+        {
+          "id": "cat-jam-free",
+          "name": "Cat Jam Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "changed": []
     }
   ]
 }
