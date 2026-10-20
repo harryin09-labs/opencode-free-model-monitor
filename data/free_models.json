@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-10-19T14:44:51.765314+05:30",
+  "checked_at": "2026-10-20T14:20:03.161126+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
   "count": 14,
   "models": [
@@ -54,6 +54,11 @@
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
+      "id": "minimax-m3.1-flash-free",
+      "name": "MiniMax M3.1 Flash Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
       "id": "nemotron-3-ultra-free",
       "name": "Nemotron 3 Ultra Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
@@ -66,11 +71,6 @@
     {
       "id": "nemotron-3.5-super-vl-free",
       "name": "Nemotron 3.5 Super VL Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
-    {
-      "id": "space-bunny-free",
-      "name": "Space Bunny Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     }
   ]
