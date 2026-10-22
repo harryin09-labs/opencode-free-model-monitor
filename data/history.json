@@ -447,6 +447,26 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-10-22",
+      "checked_at": "2026-10-22T14:22:41.664732+05:30",
+      "count": 14,
+      "added": [
+        {
+          "id": "flint-40b-free",
+          "name": "Flint 40B Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [
+        {
+          "id": "ll-alpha-free",
+          "name": "LL Alpha Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "changed": []
     }
   ]
 }

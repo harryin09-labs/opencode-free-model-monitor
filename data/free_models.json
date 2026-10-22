@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-10-21T14:20:12.998268+05:30",
+  "checked_at": "2026-10-22T14:22:41.664732+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
   "count": 14,
   "models": [
@@ -24,6 +24,11 @@
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
+      "id": "flint-40b-free",
+      "name": "Flint 40B Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
       "id": "glm-5.3-flash-free",
       "name": "GLM-5.3-Flash Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
@@ -31,11 +36,6 @@
     {
       "id": "jev-1.13-free",
       "name": "Jev 1.13 Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
-    {
-      "id": "ll-alpha-free",
-      "name": "LL Alpha Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
