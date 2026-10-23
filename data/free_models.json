@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-10-22T14:22:41.664732+05:30",
+  "checked_at": "2026-10-23T14:17:48.693889+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 14,
+  "count": 13,
   "models": [
     {
       "id": "beam-free",
@@ -51,11 +51,6 @@
     {
       "id": "mimo-v2.6-flash-free",
       "name": "MiMo-V2.6-Flash Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
-    {
-      "id": "minimax-m3.1-flash-free",
-      "name": "MiniMax M3.1 Flash Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
