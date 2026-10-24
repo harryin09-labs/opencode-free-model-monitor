@@ -481,6 +481,25 @@
         }
       ],
       "changed": []
+    },
+    {
+      "date": "2026-10-24",
+      "checked_at": "2026-10-24T13:51:53.254504+05:30",
+      "count": 11,
+      "added": [],
+      "removed": [
+        {
+          "id": "exo-free",
+          "name": "Exo Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        },
+        {
+          "id": "mimo-v2.5-free",
+          "name": "MiMo-V2.5 Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "changed": []
     }
   ]
 }
