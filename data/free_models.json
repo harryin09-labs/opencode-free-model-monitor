@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-04T16:58:05.982766+05:30",
+  "checked_at": "2026-11-05T16:55:24.523405+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 11,
+  "count": 12,
   "models": [
     {
       "id": "beam-free",
@@ -11,6 +11,11 @@
     {
       "id": "big-pickle",
       "name": "Big Pickle",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "crouton-alpha-free",
+      "name": "Crouton Alpha Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
