@@ -622,6 +622,31 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-11-07",
+      "checked_at": "2026-11-07T16:07:05.477541+05:30",
+      "count": 13,
+      "added": [
+        {
+          "id": "iceman-free",
+          "name": "Iceman Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        },
+        {
+          "id": "inkling-2-small-free",
+          "name": "Inkling 2 Small Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [
+        {
+          "id": "pulse-alpha-free",
+          "name": "Pulse Alpha Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "changed": []
     }
   ]
 }
