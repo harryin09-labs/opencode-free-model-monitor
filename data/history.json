@@ -728,6 +728,20 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-11-16",
+      "checked_at": "2026-11-16T17:27:10.288605+05:30",
+      "count": 15,
+      "added": [
+        {
+          "id": "hy4-flash-free",
+          "name": "Hy4 flash Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [],
+      "changed": []
     }
   ]
 }

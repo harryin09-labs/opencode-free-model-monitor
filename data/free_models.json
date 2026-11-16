@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-15T16:54:52.264432+05:30",
+  "checked_at": "2026-11-16T17:27:10.288605+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 14,
+  "count": 15,
   "models": [
     {
       "id": "beam-free",
@@ -26,6 +26,11 @@
     {
       "id": "glm-5.3-flash-free",
       "name": "GLM-5.3-Flash Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "hy4-flash-free",
+      "name": "Hy4 flash Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
