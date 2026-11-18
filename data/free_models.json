@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-17T17:51:33.746406+05:30",
+  "checked_at": "2026-11-18T17:38:04.976448+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 14,
+  "count": 12,
   "models": [
     {
       "id": "beam-free",
@@ -21,11 +21,6 @@
     {
       "id": "flint-40b-free",
       "name": "Flint 40B Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
-    {
-      "id": "glm-5.3-flash-free",
-      "name": "GLM-5.3-Flash Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
@@ -56,11 +51,6 @@
     {
       "id": "mimo-v2.6-flash-free",
       "name": "MiMo-V2.6-Flash Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
-    {
-      "id": "nemotron-3-ultra-free",
-      "name": "Nemotron 3 Ultra Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {

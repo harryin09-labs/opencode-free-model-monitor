@@ -756,6 +756,25 @@
         }
       ],
       "changed": []
+    },
+    {
+      "date": "2026-11-18",
+      "checked_at": "2026-11-18T17:38:04.976448+05:30",
+      "count": 12,
+      "added": [],
+      "removed": [
+        {
+          "id": "glm-5.3-flash-free",
+          "name": "GLM-5.3-Flash Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        },
+        {
+          "id": "nemotron-3-ultra-free",
+          "name": "Nemotron 3 Ultra Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "changed": []
     }
   ]
 }
