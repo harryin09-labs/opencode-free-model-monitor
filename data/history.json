@@ -799,6 +799,26 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-11-22",
+      "checked_at": "2026-11-22T17:22:50.333810+05:30",
+      "count": 12,
+      "added": [
+        {
+          "id": "tidepool-alpha-free",
+          "name": "Tidepool Alpha Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [
+        {
+          "id": "inkling-2-small-free",
+          "name": "Inkling 2 Small Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "changed": []
     }
   ]
 }

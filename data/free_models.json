@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-21T17:08:46.326646+05:30",
+  "checked_at": "2026-11-22T17:22:50.333810+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
   "count": 12,
   "models": [
@@ -34,11 +34,6 @@
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
-      "id": "inkling-2-small-free",
-      "name": "Inkling 2 Small Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
-    {
       "id": "jev-1.13-free",
       "name": "Jev 1.13 Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
@@ -61,6 +56,11 @@
     {
       "id": "nemotron-3.5-super-vl-free",
       "name": "Nemotron 3.5 Super VL Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "tidepool-alpha-free",
+      "name": "Tidepool Alpha Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     }
   ]
