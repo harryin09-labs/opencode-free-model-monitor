@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-22T17:22:50.333810+05:30",
+  "checked_at": "2026-11-23T19:02:43.404217+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 12,
+  "count": 11,
   "models": [
     {
       "id": "beam-free",
@@ -36,11 +36,6 @@
     {
       "id": "jev-1.13-free",
       "name": "Jev 1.13 Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
-    {
-      "id": "longcat-2.5-free",
-      "name": "LongCat 2.5 Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
