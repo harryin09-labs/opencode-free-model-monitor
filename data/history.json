@@ -849,6 +849,20 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-11-26",
+      "checked_at": "2026-11-26T18:32:47.273280+05:30",
+      "count": 12,
+      "added": [
+        {
+          "id": "seaglass-alpha-free",
+          "name": "Seaglass Alpha Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [],
+      "changed": []
     }
   ]
 }

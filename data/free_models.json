@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-25T18:54:01.996267+05:30",
+  "checked_at": "2026-11-26T18:32:47.273280+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 11,
+  "count": 12,
   "models": [
     {
       "id": "beam-free",
@@ -51,6 +51,11 @@
     {
       "id": "nemotron-3.5-super-vl-free",
       "name": "Nemotron 3.5 Super VL Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "seaglass-alpha-free",
+      "name": "Seaglass Alpha Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
