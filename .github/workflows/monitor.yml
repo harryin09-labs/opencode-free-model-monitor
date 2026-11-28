@@ -2,8 +2,8 @@ name: OpenCode Free Models Monitor
 
 on:
   schedule:
-    # 09:00 AM IST = 03:30 UTC
-    - cron: "30 3 * * *"
+    # 09:05 AM IST = 03:35 UTC
+    - cron: "35 3 * * *"
   workflow_dispatch:
     inputs:
       force_notify:
