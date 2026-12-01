@@ -895,6 +895,20 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-12-02",
+      "checked_at": "2026-12-02T03:03:08.213423+05:30",
+      "count": 11,
+      "added": [],
+      "removed": [
+        {
+          "id": "beam-free",
+          "name": "Beam Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "changed": []
     }
   ]
 }

@@ -1,13 +1,8 @@
 {
-  "checked_at": "2026-11-30T19:29:18.146280+05:30",
+  "checked_at": "2026-12-02T03:03:08.213423+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 12,
+  "count": 11,
   "models": [
-    {
-      "id": "beam-free",
-      "name": "Beam Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
     {
       "id": "big-pickle",
       "name": "Big Pickle",
