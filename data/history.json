@@ -925,6 +925,25 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-12-05",
+      "checked_at": "2026-12-05T17:46:02.157549+05:30",
+      "count": 13,
+      "added": [
+        {
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        },
+        {
+          "id": "tinsel-alpha-free",
+          "name": "Tinsel Alpha Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [],
+      "changed": []
     }
   ]
 }

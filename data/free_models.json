@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-04T10:03:55.737083+05:30",
+  "checked_at": "2026-12-05T17:46:02.157549+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 11,
+  "count": 13,
   "models": [
     {
       "id": "big-pickle",
@@ -54,8 +54,18 @@
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
+      "id": "subq-savant-1.4-free",
+      "name": "SubQ Savant 1.4 Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
       "id": "tidepool-alpha-free",
       "name": "Tidepool Alpha Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "id": "tinsel-alpha-free",
+      "name": "Tinsel Alpha Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     }
   ]
