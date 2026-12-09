@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T20:10:26.117646+05:30",
+  "checked_at": "2026-12-09T22:30:01.635705+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
   "count": 13,
   "models": [
@@ -39,6 +39,11 @@
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
+      "id": "muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
       "id": "nemotron-3.5-lightning-free",
       "name": "Nemotron 3.5 Lightning Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
@@ -61,11 +66,6 @@
     {
       "id": "tidepool-alpha-free",
       "name": "Tidepool Alpha Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
-    {
-      "id": "tinsel-alpha-free",
-      "name": "Tinsel Alpha Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     }
   ]

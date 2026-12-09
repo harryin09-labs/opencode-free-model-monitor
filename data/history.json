@@ -968,6 +968,26 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-12-09",
+      "checked_at": "2026-12-09T22:30:01.635705+05:30",
+      "count": 13,
+      "added": [
+        {
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [
+        {
+          "id": "tinsel-alpha-free",
+          "name": "Tinsel Alpha Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "changed": []
     }
   ]
 }
