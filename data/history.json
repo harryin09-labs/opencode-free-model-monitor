@@ -988,6 +988,26 @@
         }
       ],
       "changed": []
+    },
+    {
+      "date": "2026-12-11",
+      "checked_at": "2026-12-11T00:04:12.846355+05:30",
+      "count": 13,
+      "added": [
+        {
+          "id": "flint-v1.1-free",
+          "name": "Flint 1.1 Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [
+        {
+          "id": "flint-40b-free",
+          "name": "Flint 40B Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "changed": []
     }
   ]
 }
