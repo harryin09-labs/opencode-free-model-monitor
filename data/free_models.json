@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-12T01:21:40.919303+05:30",
+  "checked_at": "2026-12-13T00:03:52.693473+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 13,
+  "count": 12,
   "models": [
     {
       "id": "big-pickle",
@@ -51,11 +51,6 @@
     {
       "id": "nemotron-3.5-super-vl-free",
       "name": "Nemotron 3.5 Super VL Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
-    {
-      "id": "seaglass-alpha-free",
-      "name": "Seaglass Alpha Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
