@@ -1054,6 +1054,20 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-12-17",
+      "checked_at": "2026-12-17T15:36:19.972822+05:30",
+      "count": 12,
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "id": "deepseek-v4.1-flash-free",
+          "before": "DeepSeek V4.1 Flash Free",
+          "after": "DeepSeek V4.1 Flash 1214 Free"
+        }
+      ]
     }
   ]
 }

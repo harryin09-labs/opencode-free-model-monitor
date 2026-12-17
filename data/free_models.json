@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T04:57:35.414955+05:30",
+  "checked_at": "2026-12-17T15:36:19.972822+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
   "count": 12,
   "models": [
@@ -10,7 +10,7 @@
     },
     {
       "id": "deepseek-v4.1-flash-free",
-      "name": "DeepSeek V4.1 Flash Free",
+      "name": "DeepSeek V4.1 Flash 1214 Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
