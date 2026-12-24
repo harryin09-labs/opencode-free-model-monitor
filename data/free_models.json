@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-23T15:57:05.870311+05:30",
+  "checked_at": "2026-12-24T16:11:45.117217+05:30",
   "source": "https://opencode.ai/v2/docs/console/models/",
-  "count": 12,
+  "count": 11,
   "models": [
     {
       "id": "big-pickle",
@@ -20,7 +20,7 @@
     },
     {
       "id": "hy4-flash-free",
-      "name": "Hy4 flash Free",
+      "name": "Hy4.1 flash Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {
@@ -51,11 +51,6 @@
     {
       "id": "nemotron-3.5-super-vl-free",
       "name": "Nemotron 3.5 Super VL Free",
-      "url": "https://opencode.ai/v2/docs/console/models/"
-    },
-    {
-      "id": "subq-savant-1.4-free",
-      "name": "SubQ Savant 1.4 Free",
       "url": "https://opencode.ai/v2/docs/console/models/"
     },
     {

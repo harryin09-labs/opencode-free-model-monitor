@@ -1116,6 +1116,26 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-12-24",
+      "checked_at": "2026-12-24T16:11:45.117217+05:30",
+      "count": 11,
+      "added": [],
+      "removed": [
+        {
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "changed": [
+        {
+          "id": "hy4-flash-free",
+          "before": "Hy4 flash Free",
+          "after": "Hy4.1 flash Free"
+        }
+      ]
     }
   ]
 }
