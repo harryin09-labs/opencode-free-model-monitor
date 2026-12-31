@@ -1184,6 +1184,20 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-12-31",
+      "checked_at": "2026-12-31T16:46:01.221341+05:30",
+      "count": 12,
+      "added": [
+        {
+          "id": "crux-alpha-free",
+          "name": "Crux-Alpha Free",
+          "url": "https://opencode.ai/v2/docs/console/models/"
+        }
+      ],
+      "removed": [],
+      "changed": []
     }
   ]
 }
