@@ -371,6 +371,18 @@
       "github_run_id": "52954695477",
       "github_run_attempt": "1",
       "telegram_report": "monitor-step-succeeded"
+    },
+    "2027-01-01": {
+      "date_ist": "2027-01-01",
+      "expected_at_utc": "2027-01-01T03:23:00+00:00",
+      "started_at_utc": "2027-01-01T11:26:24.000123+00:00",
+      "completed_at_utc": "2027-01-01T11:26:29.158542+00:00",
+      "delay_minutes_to_start": 483.4,
+      "delay_minutes_to_completion": 483.5,
+      "trigger_cron": "23 3 * * *",
+      "github_run_id": "53131813919",
+      "github_run_attempt": "1",
+      "telegram_report": "monitor-step-succeeded"
     }
   }
 }
